@@ -9,51 +9,68 @@
     <title>Allen Shan</title>
   </head>
   <body>
-    <nav>
-      <p class="site-name"><a href="index.html">Home</a></p>
-      <p>
-        <a href="contact.html" aria-label="Contact Allen Shan">Contact</a>
-        &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/allenshan/" target="_blank" rel="noopener noreferrer" aria-label="Allen Shan LinkedIn">LinkedIn</a>
-        &nbsp;|&nbsp;
-        <a href="https://github.com/Allenshan3" target="_blank" rel="noopener noreferrer" aria-label="Allen Shan GitHub">GitHub</a>
-      </p>
+    <nav class="site-nav" aria-label="Primary">
+      <div class="nav-inner">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html#education">Education</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#experience">Work</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a
+            href="https://www.linkedin.com/in/allenshan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Allen Shan LinkedIn"
+          >LinkedIn</a>
+          &nbsp;|&nbsp;
+          <a href="contact.html" aria-label="Contact Allen Shan">Contact</a>
+        </div>
+      </div>
     </nav>
+
+        <!-- &nbsp;|&nbsp;
+        <a href="https://github.com/Allenshan3" target="_blank" rel="noopener noreferrer" aria-label="Allen Shan GitHub">GitHub</a> -->
+
 
     <header>
       <div>
         <h1 class="hidden">Fengwei (Allen) Shan</h1>
         <p class="address hidden">&bull; Cumming, GA 30041 &bull; allenfengwei@gmail.com</p> 
         <div class="tagline-container">
-            <p class="tagline hidden">Computer Science @ University of Georgia</p>
-            <p class="tagline hidden">Former Research Assistant @ SensorWeb Research Lab</p>
+          <p class="tagline hidden">
+            I'm Fengwei (Allen) Shan, a Computer Science student at the University of Georgia with a minor in Business and a certificate in Applied Data Analytics.
+          </p>
+          <p class="tagline hidden">
+            I focus on building scalable software systems and am pursuing a graduate degree in Fall 2027. Currently seeking internships in software engineering, data, or systems.
+          </p>
+          <!-- <p class="tagline hidden">Former Research Assistant @ SensorWeb Research Lab</p> -->
         </div>
       </div>
       <img src="images/image.jpeg" alt="Headshot" class="hidden">
     </header>
     
     <main>
-      <section aria-labelledby="education">
+      <section aria-labelledby="education" id="education">
         <h2 id="education">Education</h2>
         <dl class="hidden">
           <dt>University of Georgia</dt>
-          <dd>Expected: May 2027</dd>
+          <dd>May 2027</dd>
           <dt>Bachelor of Science in Computer Science | Minor in Business | Certificate of Applied Data Science</dt>
-          <dd>Dean's List: Fall 2023, Fall 2025</dd>
+          <dd>Awards & Honors: Presidential Scholar (Spring 2026), Dean's List (Fall 2025), Dean's List (Fall 2023)</dd>
         </dl>
       </section>
       
       <section aria-labelledby="skills">
         <h2 id="skills">Skills</h2>
         <ul>
-          <li><strong>Programming & Software Engineering:</strong> Java, Python, C, C++, JavaScript, TypeScript, HTML5, CSS, Tailwind CSS, SQL, Object-Oriented Programming, Multithreading, Concurrent Programming</li>
-          <li><strong>Frameworks & Architecture:</strong> Java Spring Boot, Spring Security, Spring Interceptor, React.js, Next.js, JavaFX, Model-View-Controller (MVC), Mustache, Chart.js, Leaflet, RapidAPI, Eureka Server</li>
-          <li><strong>Database & Data Management:</strong> MySQL, Java Database Connectivity, MongoDB, Mongoose ODM, Database Design, Normalization, SQL Indexing, JSON, REST APIs, Redis</li>
-          <li><strong>Cloud, DevOps & Distributed Systems:</strong> Linux, Unix, Docker, Microservices, Distributed Locking, Maven, Kubernetes, AWS, Kafka, Jenkins</li>
-          <li><strong>IoT & Security Tools:</strong> ThingsBoard, JSON Web Token (JWT), Postman, Swagger, Emacs, Project Management Tools</li>
-          <li><strong>Collaborative & Professional Methodology:</strong> Git, GitHub, Agile Development, Leadership, Strategic Project Management</li>
-          <li><strong>Specialized Design & Research:</strong> Tinkercad, 3D Printing, WordPress, Wix, Graphical User Interface (GUI)</li>
-          <li><strong>Languages:</strong> English, Chinese</li>
+          <li><strong>Programming:</strong> Java, C/C++, Python, JavaScript, TypeScript, HTML/CSS, SQL, Concurrent Programming</li>
+          <li><strong>Frameworks & Technologies:</strong> Tailwind CSS, Spring Boot, Spring Security, React.js, Next.js, REST APIs, Microservices, Kafka, Redis, JWT, Multithreading, Spring Interceptor, Eureka Server, Model-View-Controller (MVC)</li>
+          <li><strong>Database & Developer Tools:</strong> Git, MySQL, MongoDB, Linux, Unix, AWS, Docker, Kubernetes, Jenkins, Maven, Postman</li>
+          <li><strong>APIs, IoT & Platforms:</strong> RapidAPI, ThingsBoard, WordPress</li>
         </ul>
       </section>
 
@@ -65,10 +82,9 @@
         <!-- Position and Company -->
         <dt>Peer Tutor</dt>
         <dd class="company">UGA Office for Student Success and Achievement</dd>
-        <dd class="timeframe">Feb 2026 - Present</dd>
+        <dd class="timeframe">Feb 2026 - Dec 2026</dd>
 
-        <!-- Bullet Points -->
-        <dd class="bullet-point">
+        <!-- <dd class="bullet-point">
           Provides one-on-one and group study pod tutoring sessions for:
           <ul class="sub-bullet-list">
             <li>Intro to Computing and Programming</li>
@@ -76,15 +92,15 @@
             <li>Calculus II</li>
             <li>Computing, Ethics, and Society</li>
           </ul>
-        </dd>
+        </dd> -->
 
+        <dd class="bullet-point">Facilitated individual and small-group tutoring sessions for Intro to Computing and Programming, Web Programming, Calculus II, and Computing, Ethics, and Society</dd>
+        <dd class="bullet-point">Diagnosed recurring student bottlenecks in algorithm design, debugging, and integral calculus, translating complex technical concepts into structured problem-solving frameworks to improve exam readiness and course performance</dd>
 
-        <!-- Position and Company -->
         <dt>Software Engineer Intern</dt>
         <dd class="company">Eth Tech</dd>
         <dd class="timeframe">Dec 2025 - May 2026</dd>
         
-        <!-- Bullet Points -->
         <dd class="bullet-point">Designed and implemented REST API endpoints for payment and notification services using Java Spring Boot, integrating MySQL via Spring JPA with a custom database schema</dd>
         <dd class="bullet-point">Utilized Kafka for asynchronous communication between microservices, including passenger, driver, and order services, following a microservice architecture</dd>
         <dd class="bullet-point">Developed an authentication system using Spring Interceptor and JWT, ensuring a secure access across services</dd>
@@ -94,28 +110,24 @@
         <dd class="bullet-point">Documented APIs with Swagger, performed functional testing with Postman, and conducted load testing with JMEter to ensure system reliability and performance</dd>
         
 
-
-        <!-- Position and Company -->
         <dt>Research Assistant</dt>
         <dd class="company">UGA SensorWeb Research Laboratory</dd>
         <dd class="timeframe">Jan 2024 - Oct 2025</dd>
         
-        <!-- Bullet Points -->
         <dd class="bullet-point">Developed an interactive full-stack smartplug user management dashboard for UGA Facilities Management Division to manage electric vehicle charging, featuring real-time device monitoring, version and status control, alert systems, automated scheduling, energy estimation, and map visualization using HTML, CSS, JavaScript, ThingsBoard, and FastAPI. </dd>
         <dd class="bullet-point">Engineered a custom full-stack IoT control dashboard on ThingsBoard for real-time device monitoring/control and integrated a FastAPI backend to handle device relay control, frequency setting, OTA updates, and system theming</dd>
         <dd class="bullet-point">Updated and enhanced the lab's website using WordPress by adding a personalized achievements page, updated project descriptions and team page, and improved the homepage with visuals from conferences and prior projects</dd>
         <dd class="bullet-point">Collected and analyzed heart rate, respiration rate, and blood pressure data, comparing metrics with BedDot, a contactless IoT health monitoring device, for accuracy and performance evaluation</dd>
         
 
-        <!-- Position and Company -->
         <dt>AI Researcher Intern</dt>
         <dd class="company">GCL New Energy, Ltd.</dd>
         <dd class="timeframe">May 2024 - Jun 2024</dd>
         
-        <!-- Bullet Points -->
         <dd class="bullet-point">Researched the application of LLMs in the new energy sector, identifying opportunities to optimize energy systems</dd>
         <dd class="bullet-point">Analyzed challenges and opportunities of integrating AI into new energy tech and power grids to enhance performance</dd>
         <dd class="bullet-point">Collaborated with partner business in Hangzhou on AI-related investment projects, contributing to strategic development and innovation in the energy sector</dd>
+
     </dl>
 </section>
       
@@ -134,7 +146,6 @@
                 <img class="carousel-image" src="images/School Administration & Analytics Dashboard/InstructorPage.png" alt="Instructor Page">
                 <img class="carousel-image" src="images/School Administration & Analytics Dashboard/StudentClassPage.png" alt="Student Class Page">
 
-                <!-- Manual Navigation Buttons -->
                 <button class="prev-btn" aria-label="Previous image">❮</button>
                 <button class="next-btn" aria-label="Next image">❯</button>
             </div>
@@ -159,7 +170,6 @@
                 <img class="carousel-image active" src="images/Job Tracker/jobTracker01.png" alt="Job Tracker Homepage">
                 <img class="carousel-image" src="images/Job Tracker/jobTracker02.png" alt="Job Tracker Dashboard ">
                 <img class="carousel-image" src="images/Job Tracker/jobTracker03.png" alt="Job Tracker Search">
-                <!-- Manual Navigation Buttons -->
                 <button class="prev-btn" aria-label="Previous image">❮</button>
                 <button class="next-btn" aria-label="Next image">❯</button>
             </div>
@@ -179,7 +189,6 @@
             <div class="image-carousel-management">
                 <img class="carousel-image active" src="images/Cache & Connect/cache&ConnectHome.png" alt="Cache & Connect Homepage">
                 <img class="carousel-image" src="images/Cache & Connect/cache&ConnectView.png" alt="Cache & Connect Authenticated">
-                <!-- Manual Navigation Buttons -->
                 <button class="prev-btn" aria-label="Previous image">❮</button>
                 <button class="next-btn" aria-label="Next image">❯</button>
             </div>
@@ -193,13 +202,11 @@
             </ul>
           </div>
 
-         <!-- START OF MODIFIED CARD with Buttons -->
           <div class="card hidden">
             <h3>Smartplug Management Dashboard</h3>
             <div class="image-carousel-management">
                 <img class="carousel-image active" src="images/Smartplug Management Dashboard/managementDashboard01.png" alt="Smartplug User Dashboard Homepage">
                 <img class="carousel-image" src="images/Smartplug Management Dashboard/managementDashboard02.png" alt="Smartplug User Dashboard Smartplug State">
-                <!-- Manual Navigation Buttons -->
                 <button class="prev-btn" aria-label="Previous image">❮</button>
                 <button class="next-btn" aria-label="Next image">❯</button>
             </div>
@@ -223,7 +230,6 @@
             </ul>
           </div>
  
-          <!-- END OF MODIFIED CARD -->
           <div class="card hidden">
             <h3>Website Developer</h3>
             <img src="images/Intelligent Power Website/websiteDeveloper.png" alt="Website Developer">
@@ -247,20 +253,21 @@
 
     <footer>
       <p>
-        <i class="fa-solid fa-copyright"></i> 2026 
-        <a href="contact.html">Contact</a> &nbsp;|&nbsp;
+        <i class="fa-solid fa-copyright"></i> 2027 
         <a href="https://www.linkedin.com/in/allenshan/" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-linkedin"></i> LinkedIn
-        </a> &nbsp;|&nbsp;
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+        &nbsp;|&nbsp;
+        <a href="contact.html">Contact</a> 
+        <!-- </a> &nbsp;|&nbsp;
         <a href="https://github.com/Allenshan3" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github"></i> GitHub
+          <i class="fa-brands fa-github"></i> GitHub -->
         </a>
       </p>
     </footer>
 
     
    <script>
-  // Elements to animate on scroll
+  // animate on scroll
   const animatedElements = [
     document.querySelector('header h1'),
     document.querySelector('header img'),
@@ -272,7 +279,7 @@
     ...document.querySelectorAll('.card')
   ];
 
-  // Assign initial hidden state
+  // initial hidden state
   animatedElements.forEach(el => {
     if (el) el.classList.add('hidden');
   });
@@ -292,13 +299,12 @@
         entry.target.classList.remove('reveal-up', 'reveal-left', 'reveal-right');
       }
     });
-  }, { threshold: 0.2 });
+  }, { threshold: 0.08 });
 
   animatedElements.forEach(el => {
     if (el) observer.observe(el);
   });
   
-  // --- Start of Manual Image Carousel Logic with Auto-rotation ---
 
   document.addEventListener('DOMContentLoaded', () => {
       const carousels = document.querySelectorAll('.image-carousel-management');
@@ -309,13 +315,12 @@
           const nextBtn = carousel.querySelector('.next-btn');
           let currentIndex = 0;
           let autoRotateInterval;
-          const autoRotateDelay = 5000; // seconds
+          const autoRotateDelay = 5000;
 
           function updateCarousel() {
               images.forEach((img, index) => {
                   img.classList.remove('active');
               });
-              // Set the image at the current index to active
               images[currentIndex].classList.add('active');
           }
 
@@ -331,34 +336,29 @@
               startAutoRotate();
           }
 
-          // Logic for previous button click
+          // previous button click
           prevBtn.addEventListener('click', () => {
-              // Decrement index, wrapping around to the end if necessary
               currentIndex = (currentIndex - 1 + images.length) % images.length;
               updateCarousel();
               resetAutoRotate();
           });
 
-          // Logic for next button click
+          // next button click
           nextBtn.addEventListener('click', () => {
-              // Increment index, wrapping around to the start if necessary
               currentIndex = (currentIndex + 1) % images.length;
               updateCarousel();
               resetAutoRotate();
           });
           
-          // Ensure the carousel works even if there's only one image
           if (images.length <= 1) {
               prevBtn.style.display = 'none';
               nextBtn.style.display = 'none';
           } else {
-              // Start auto-rotation only if there are multiple images
               startAutoRotate();
           }
       });
   });
 
-  // --- End of Manual Image Carousel Logic with Auto-rotation ---
 </script>
 
 

@@ -9,15 +9,27 @@
     <title>Contact Allen Shan</title>
   </head>
   <body>
-    <nav>
-      <p class="site-name"><a href="index.html">Home</a></p>
-      <p>
-        <a href="contact.html" aria-label="Contact Allen Shan">Contact</a>
-        &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/allenshan/" target="_blank" rel="noopener noreferrer" aria-label="Allen Shan LinkedIn">LinkedIn</a>
-        &nbsp;|&nbsp;
-        <a href="https://github.com/Allenshan3" target="_blank" rel="noopener noreferrer" aria-label="Allen Shan GitHub">GitHub</a>
-      </p>
+    <nav class="site-nav" aria-label="Primary">
+      <div class="nav-inner">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html#education">Education</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#experience">Work</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a
+            href="https://www.linkedin.com/in/allenshan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Allen Shan LinkedIn"
+          >LinkedIn</a>
+          &nbsp;|&nbsp;
+          <a href="contact.html" aria-label="Contact Allen Shan">Contact</a>
+        </div>
+      </div>
     </nav>
 
     <header>
@@ -80,13 +92,14 @@
 
     <footer>
       <p>
-        <i class="fa-solid fa-copyright"></i> 2026 
-        <a href="contact.html">Contact</a> &nbsp;|&nbsp;
+        <i class="fa-solid fa-copyright"></i> 2027 
         <a href="https://www.linkedin.com/in/allenshan/" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-linkedin"></i> LinkedIn
-        </a> &nbsp;|&nbsp;
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+        &nbsp;|&nbsp;
+        <a href="contact.html">Contact</a> 
+        <!-- </a> &nbsp;|&nbsp;
         <a href="https://github.com/Allenshan3" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github"></i> GitHub
+          <i class="fa-brands fa-github"></i> GitHub -->
         </a>
       </p>
     </footer>
@@ -121,7 +134,7 @@
             entry.target.classList.remove('reveal-up', 'reveal-left', 'reveal-right');
           }
         });
-      }, { threshold: 0.2 });
+      }, { threshold: 0.08 });
 
       animatedElements.forEach(el => {
         if (el) observer.observe(el);
